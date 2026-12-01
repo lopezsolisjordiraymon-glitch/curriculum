@@ -1,0 +1,26 @@
+body {
+    margin: 0;
+    background-color: #fffcfc;
+    text-align: center;
+}
+
+
+header {
+    color: rgb(0, 0, 0);
+    padding: 20px;
+    background-color: antiquewhite;
+    
+}
+
+nav {
+    background-color: #b3e6f3;
+    padding: 20px;
+}
+
+nav a {
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    margin: 30px;
+}
+
+
